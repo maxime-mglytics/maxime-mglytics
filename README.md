@@ -11,13 +11,18 @@ I like turning complex topics, from economic policy to organisational challenges
 - **Applied AI**: LLMs used as analytical tools, with explicit verification rules rather than blind trust
 - **Public finance and economics**: budget analysis and financial monitoring for public organisations
 
-## Open work: an AI fact-checking framework
+## Open work: building and evaluating an AI fact-checking framework
 
-A methodological framework that makes AI assistants cross-check their sources, state a level of certainty and end with an auditable source table. It comes with an evaluation that measures how well it works.
+I work on two things, with equal weight:
 
-- 📄 [The framework](https://mglytics.be/methodologie_ia)
-- 📊 [Evaluation of the framework](https://mglytics.be/evaluation_cadre_ia)
-- 💻 [Source files and version history](https://github.com/maxime-mglytics/cadre-fact-checking-ia)
+- **The framework**: instructions that make AI assistants cross-check their sources, state a level of certainty and end with an auditable source table.
+- **Its evaluation**: comparative tests of what such instructions actually change in the answers (sources really opened, accuracy, cost). Three evaluations and 960 runs so far, with protocols, data, scripts and limitations published.
+
+Links:
+
+- 📄 [The framework](https://mglytics.be/methodologie_ia-en)
+- 📊 [Evaluation of the framework](https://mglytics.be/evaluation_cadre_ia-en)
+- 💻 [Source files, evaluation data and version history](https://github.com/maxime-mglytics/cadre-fact-checking-ia)
 
 ## Education
 
